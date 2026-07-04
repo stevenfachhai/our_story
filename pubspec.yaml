@@ -1,0 +1,52 @@
+name: our_story
+description: "A romantic proposal web app built with Flutter."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Fonts
+  
+
+  # Text Animation
+  
+
+  # Lottie Animation
+  lottie: ^3.3.2
+
+  # Beautiful Animations
+  animate_do: ^4.2.0
+
+ 
+
+  # Glass UI
+  glassmorphism: ^3.0.0
+  google_fonts: ^8.1.0
+  confetti: ^0.8.0
+  animated: ^2.0.0
+  animated_text_kit: ^4.3.0
+  firebase_core: ^4.11.0
+  cloud_firestore: ^6.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/image/
+    - assets/lottie/
+    - assets/music/
